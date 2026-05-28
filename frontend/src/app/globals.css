@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+  --teal:       #159da1;
+  --teal-dark:  #117a7e;
+  --teal-light: #159da1;
+  --teal-bg:    #f0fdfa;
+  --teal-pale:  #ccfbf1;
+  --text-dark:  #0f172a;
+  --text-mid:   #374151;
+  --text-soft:  #64748b;
+  --border:     #e5e7eb;
+  --white:      #ffffff;
+  --bg:         #f8fafc;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: var(--bg);
+  color: var(--text-dark);
+  -webkit-font-smoothing: antialiased;
+}
+
+a { text-decoration: none; color: inherit; }
+button { font-family: 'Montserrat', sans-serif; cursor: pointer; }
+ul { list-style: none; }
+/* Animaciones globales */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes shimmer {
+  0%   { background-position: -200% 0; }
+  100% { background-position:  200% 0; }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
